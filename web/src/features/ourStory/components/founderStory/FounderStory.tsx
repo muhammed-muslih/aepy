@@ -61,19 +61,19 @@ const FounderStory = () => {
                 <span className="text-aepy-orange">Begins with a Journey.</span>
               </SectionHeading>
 
-              <div
+              {/* <div
                 aria-hidden="true"
                 className="mt-4 h-1 w-28 -rotate-2 rounded-full bg-aepy-orange sm:w-36"
-              />
+              /> */}
             </Reveal>
 
-            <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate sm:text-lg sm:leading-8">
+            <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate/80 sm:text-lg sm:leading-8">
               <Reveal direction="up" delay={0.1}>
                 <p>
                   Every story has a beginning. For{" "}
-                  <strong>A.P. Mahamood</strong>, it began in Thalassery,
-                  Kannur, where he grew up before setting out to build a future
-                  of his own.
+                  <strong className="text-aepy-chocolate">A.P. Mahamood</strong>
+                  , it began in Thalassery, Kannur, where he grew up before
+                  setting out to build a future of his own.
                 </p>
               </Reveal>
 
@@ -114,10 +114,11 @@ const FounderStory = () => {
                   <span className="inline-flex rounded-full bg-aepy-orange px-3 py-0.5 font-semibold text-white">
                     1965
                   </span>
-                  , he opened <strong>A P Bakery</strong> near Miraj railway
-                  station. And with that small bakery, a legacy began — one that
-                  continues to bring people together through the simple joy of
-                  good food.
+                  , he opened{" "}
+                  <strong className="text-aepy-chocolate">A P Bakery</strong>{" "}
+                  near Miraj railway station. And with that small bakery, a
+                  legacy began — one that continues to bring people together
+                  through the simple joy of good food.
                 </p>
               </Reveal>
             </div>

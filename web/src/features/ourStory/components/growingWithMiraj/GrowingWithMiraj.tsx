@@ -81,23 +81,19 @@ const GrowingWithMiraj = () => {
                 Growing with Miraj
               </SectionEyebrow>
 
-              <SectionHeading
-                as="h2"
-                headingColor="chocolate"
-                className="max-w-2xl"
-              >
+              <SectionHeading as="h2" headingColor="chocolate">
                 From a Small Beginning to a{" "}
                 <span className="text-aepy-orange">Lasting Legacy.</span>
               </SectionHeading>
 
-              <div
+              {/* <div
                 aria-hidden="true"
                 className="mt-3 h-1 w-32 -rotate-2 rounded-full bg-aepy-orange sm:w-40"
-              />
+              /> */}
             </Reveal>
 
             <Reveal direction="up" delay={0.2}>
-              <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate sm:text-lg sm:leading-8">
+              <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate/80 sm:text-lg sm:leading-8">
                 <p>
                   What began with a small bakery founded by A.P. Mahamood in
                   1965 gradually grew into a name familiar to the people of

@@ -71,15 +71,15 @@ const RailwayVision = () => {
                 </SectionHeading>
 
                 {/* Orange underline accent */}
-                <div
+                {/* <div
                   aria-hidden="true"
                   className="mt-4 h-1 w-28 -rotate-2 rounded-full bg-aepy-orange sm:w-36"
-                />
+                /> */}
               </div>
             </Reveal>
 
             <Reveal direction="up" delay={0.2}>
-              <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate sm:text-lg sm:leading-8">
+              <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate/80 sm:text-lg sm:leading-8">
                 <p>
                   In the 1960s, Miraj railway station was a busy stop for steam
                   trains. Powered by coal, these trains would halt for a few
@@ -89,8 +89,10 @@ const RailwayVision = () => {
                 <p>
                   For the travellers waiting at the station, those hours offered
                   a little time to pause. And for{" "}
-                  <strong className="font-semibold">A.P. Mahamood</strong>, they
-                  presented an opportunity.
+                  <strong className="font-semibold text-aepy-chocolate">
+                    A.P. Mahamood
+                  </strong>
+                  , they presented an opportunity.
                 </p>
 
                 <p>
@@ -109,8 +111,10 @@ const RailwayVision = () => {
                 <p>
                   That small beginning near Miraj railway station marked the
                   first step in building{" "}
-                  <strong className="font-semibold">A P Bakery</strong> — a name
-                  that would become part of the town’s everyday life.
+                  <strong className="font-semibold text-aepy-chocolate">
+                    A P Bakery
+                  </strong>{" "}
+                  — a name that would become part of the town’s everyday life.
                 </p>
               </div>
             </Reveal>
