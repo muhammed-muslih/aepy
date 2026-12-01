@@ -104,13 +104,11 @@ const TraditionThatLivesOn = () => {
             </Reveal>
 
             <Reveal direction="up" delay={0.2}>
-              <div className="mt-6 space-y-5 text-base leading-7 text-aepy-chocolate/80 sm:text-lg sm:leading-8">
-                <p className="mt-6 max-w-xl text-base leading-relaxed text-aepy-chocolate/80 sm:text-lg">
-                  What began as a small bakery in 1965 has grown into a trusted
-                  and much-loved name, thanks to the people, the products and
-                  the community that continue to be a part of our journey.
-                </p>
-              </div>
+              <p className="mt-6 max-w-xl text-base leading-7 text-aepy-chocolate/80 sm:text-lg sm:leading-8">
+                What began as a small bakery in 1965 has grown into a trusted
+                and much-loved name, thanks to the people, the products and the
+                community that continue to be a part of our journey.
+              </p>
             </Reveal>
             {/* Highlights */}
             <div className="mt-8 space-y-5 sm:mt-10">
@@ -152,12 +150,6 @@ const TraditionThatLivesOn = () => {
           </div>
         </div>
       </Container>
-
-      {/* Soft curved bottom transition */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -bottom-16 left-[-5%] h-24 w-[110%] rounded-[50%] bg-aepy-hero sm:-bottom-20 sm:h-32"
-      />
     </section>
   );
 };
