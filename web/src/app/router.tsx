@@ -5,6 +5,7 @@ import ContactPage from "@/features/contact/ContactPage";
 import OutletsPage from "@/features/outlets/OutletsPage";
 import ManufacturingPage from "@/features/manufacturing/ManufacturingPage";
 import OurStoryPage from "@/features/ourStory/OurStoryPage";
+import ProductsPage from "@/features/products/ProductsPage";
 
 const router = createBrowserRouter([
   {
@@ -13,6 +14,10 @@ const router = createBrowserRouter([
       {
         path: "/",
         element: <HomePage />,
+      },
+      {
+        path: "/products",
+        element: <ProductsPage />,
       },
       {
         path: "/our-story",

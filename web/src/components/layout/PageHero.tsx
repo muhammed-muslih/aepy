@@ -221,16 +221,16 @@ const PageHero = ({
                     className="pointer-events-none absolute inset-0"
                   >
                     {/* Top fade */}
-                    <div className="absolute inset-x-0 top-0 h-[12%] bg-linear-to-b from-aepy-hero via-aepy-hero/70 to-transparent" />
+                    <div className="absolute inset-x-0 top-0 h-[2%] bg-linear-to-b from-aepy-hero via-aepy-hero/70 to-transparent" />
 
                     {/* Bottom fade */}
-                    <div className="absolute inset-x-0 bottom-0 h-[12%] bg-linear-to-t from-aepy-hero via-aepy-hero/70 to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 h-[2%] bg-linear-to-t from-aepy-hero via-aepy-hero/70 to-transparent" />
 
                     {/* Left fade */}
-                    <div className="absolute inset-y-0 left-0 w-[12%] bg-linear-to-r from-aepy-hero via-aepy-hero/70 to-transparent" />
+                    <div className="absolute inset-y-0 left-0 w-[2%] bg-linear-to-r from-aepy-hero via-aepy-hero/70 to-transparent" />
 
                     {/* Right fade */}
-                    <div className="absolute inset-y-0 right-0 w-[12%] bg-linear-to-l from-aepy-hero via-aepy-hero/70 to-transparent" />
+                    <div className="absolute inset-y-0 right-0 w-[2%] bg-linear-to-l from-aepy-hero via-aepy-hero/70 to-transparent" />
                   </div>
                 )}
               </div>
